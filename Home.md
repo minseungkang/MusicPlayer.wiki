@@ -1,8 +1,4 @@
-Welcome to the DPProject2016_MusicPlayer wiki!
-
-추가 확장 기능을 적용하는데 원래 디자인의 장애물에 대해 생각해보고
-
-이 장애물을 타개하기 위한 패턴 5개 및 패턴을 적용하는 이유에 대해 생각해오기
+추가 확장 기능을 적용하는데 원래 디자인의 장애물에 대해 생각해보고 이 장애물을 타개하기 위한 패턴 5개 및 패턴을 적용하는 이유에 대해 생각해오기
 
 ### 송치완
 * 폴더 선택 말고 파일별 선택 기능 추가 : 무슨 패턴을 적용할까
@@ -27,3 +23,16 @@ Welcome to the DPProject2016_MusicPlayer wiki!
 * 가사 출력에서 가사 객체를 Observable, 출력 컴포넌트를 Observer로 하여 Observer pattern 적용.
 * 버튼이 눌릴 때, 버튼 이미지 업데이트가 순서대로 되는게 보임. 한 번에 여러 버튼이 업데이트 되는 상황이 있는데 이 때, 순서대로 말고 한 번에 업데이트 되도록 할 수는 없나 -> 오늘 배운 Mediator 쓰면 될듯!
 
+### 이원준
+
+* RecursiveFinder : Composite 패턴을 아마 사용한 상태일텐데..?
+  * 다양한 파일 확장자 검색(현재 mp3만 적용 중)
+  * 파일들을 추가하는 기능이 존재하던가?
+  * Template 패턴?
+* MVC
+  * 애초에 MVC를 알려주었으니 우리 전체 구조에 다시 적용해볼 수 있지 않을까. 그리고 데이터와 UI 구성이 혼용되어 있는 상태
+  * 현재는 Swing + JavaFX 혼합구조 형태
+* MusicListManager & MusicPlayList
+  * Singletone 패턴 더 적용 + Observer 패턴도 가능하지 않을까
+* Music
+  * Music의 State가 지금 한정적인가? 상태들을 추가해야 된다면 State Pattern을 사용하는 편이 나을 것이다
