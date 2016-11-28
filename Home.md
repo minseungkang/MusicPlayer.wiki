@@ -53,13 +53,19 @@
 * recursiveFinder -> Finder
 
 ## 새 기능
-1. 재생 상태에 따른 뷰 변화 -> facade(협업), M-V-C
-2. 파일 별 선택 -> 컴포지트
+1. 재생 상태에 따른 뷰 변화 -> M-V-C
 2. 정렬 방식 -> strategy 패턴
 2. 파일 확장자, 모든 확장자 구분없이 재생 -> strategy 패턴, 이터레이터
 2. ListManager -> Singleton 완벽하게, Observer
-2. 음악 상태 -> State Pattern
 
 
+#11월 28일 월요일 회의
 
+##남은 일
+1. 패턴 1개 적용하기. - 미정
+   후보 : Equalizer(Template Method..?), Theme(Abstract Factory)
+2. Unit Test - 강민승, 남효민
+3. 기능 버그 고치기 - 강민승, 남효민
+4. 컨트롤러 마무리 - 장용운, 이원준
+5. 문서 - 송치완
 
